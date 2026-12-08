@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CatCompanion</string>
+    <string name="home_title">My Cats</string>
+    <string name="back_button">Back</string>
+    <string name="cat_breed">Breed: %1$s</string>
+    <string name="cat_birth_date">Birth date: %1$s</string>
+    <string name="cat_weight">Weight: %1$.1f kg</string>
+    <string name="cat_favorite_food">Favorite food: %1$s</string>
+    <string name="cat_not_found">Cat not found.</string>
+</resources>
