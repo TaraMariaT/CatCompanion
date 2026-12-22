@@ -18,11 +18,13 @@ import androidx.compose.ui.unit.dp
 import com.example.catcompanion.R
 import com.example.catcompanion.data.model.Cat
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Button
 
 @Composable
 fun HomeScreen(
     cats: List<Cat>,
-    onCatClick: (Int) -> Unit
+    onCatClick: (Int) -> Unit,
+    onAddCatClick: () -> Unit
 ) {
     Column(
         modifier = Modifier
@@ -33,6 +35,14 @@ fun HomeScreen(
             text = stringResource(R.string.home_title),
             style = MaterialTheme.typography.headlineMedium
         )
+        Button(
+            onClick = onAddCatClick,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = 12.dp)
+        ) {
+            Text(stringResource(R.string.add_cat_button))
+        }
 
         LazyColumn(
             verticalArrangement = Arrangement.spacedBy(12.dp),

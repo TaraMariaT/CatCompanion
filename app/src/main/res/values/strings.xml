@@ -7,4 +7,20 @@
     <string name="cat_weight">Weight: %1$.1f kg</string>
     <string name="cat_favorite_food">Favorite food: %1$s</string>
     <string name="cat_not_found">Cat not found.</string>
+    <string name="add_cat_title">Add a new cat</string>
+    <string name="cat_name">Name</string>
+    <string name="cat_birth_date_input">Birth date</string>
+    <string name="cat_breed_input">Breed</string>
+    <string name="cat_weight_input">Weight (kg)</string>
+    <string name="cat_favorite_food_input">Favorite food</string>
+    <string name="add_cat_error">Please fill in all fields with valid information.</string>
+    <string name="save_button">Save</string>
+    <string name="add_cat_button">Add cat</string>
+    <string name="edit_cat_title">Edit cat</string>
+    <string name="select_birth_date">Select a birth date</string>
+    <string name="choose_date">Choose date</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="cat_age">Age: %1$s</string>
+    <string name="cat_edit_button">Edit</string>
 </resources>
